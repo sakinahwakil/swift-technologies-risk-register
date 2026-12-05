@@ -1,0 +1,16 @@
+ID,Risk,Category,Likelihood,Impact,Score,Rating,Owner,Treatment Plan,NIST CSF 2.0 Category
+1,Weak access controls or excessive permissions,Technology,4,4,16,High,Head of Engineering,"Require multi-factor authentication, give staff only the access their role needs, and review access every quarter.","PR.AA Identity Management, Authentication, and Access Control"
+7,One person holds critical knowledge or access,People,4,4,16,High,CTO,"Document key systems, share access with a backup person, and cross-train.","GV.RR Roles, Responsibilities, and Authorities"
+12,Passwords or API keys leaked in code,Technology,4,4,16,High,Head of Engineering,Scan repositories for secrets and store keys in a secrets manager.,PR.DS Data Security
+14,No separation between developing and deploying,Process,4,4,16,High,CTO,Require that the person who writes a change is not the only one who can release it.,"PR.AA Identity Management, Authentication, and Access Control"
+2,Former employees keep access after they leave,Process,3,5,15,High,People Ops Lead,Use an offboarding checklist and remove all access within 24 hours of departure.,"PR.AA Identity Management, Authentication, and Access Control"
+13,Security policies are missing or out of date,Compliance,5,3,15,High,Security Lead,"Write the core security policies, assign an owner to each, and review them yearly.",GV.PO Policy
+11,Denial-of-service attack,Technology,3,4,12,High,Head of Engineering,Use a traffic filtering service and test that the product can scale under load.,PR.IR Technology Infrastructure Resilience
+3,Phishing or social engineering of staff,People,4,3,12,High,Security Lead,"Run phishing simulations, train staff to report suspicious emails, and require multi-factor authentication.",PR.AT Awareness and Training
+4,Weak logging and monitoring,Technology,3,3,9,Medium,Head of Engineering,Send logs to one central place and set alerts for unusual activity.,DE.CM Continuous Monitoring
+5,Personal devices used for work,Technology,3,3,9,Medium,IT Admin,Set minimum security rules for personal devices or provide company devices.,PR.PS Platform Security
+6,Customer security commitments are not met,Compliance,3,3,9,Medium,CEO,Track security promises in customer contracts and check them against actual controls.,GV.OC Organizational Context
+8,Unpatched software and dependencies,Technology,3,3,9,Medium,Head of Engineering,Set patch deadlines by severity and scan dependencies automatically.,PR.PS Platform Security
+9,Cloud misconfiguration exposes data,Technology,3,3,9,Medium,Head of Engineering,"Define cloud settings as code, scan for misconfigurations, and review changes before release.",PR.PS Platform Security
+15,No tested incident response plan,Process,3,3,9,Medium,Security Lead,Write an incident response plan and test it with a tabletop exercise each year.,RS.MA Incident Management
+10,Lost or stolen company laptop,Technology,3,2,6,Medium,IT Admin,Require disk encryption and use device management so lost laptops can be wiped remotely.,PR.PS Platform Security
